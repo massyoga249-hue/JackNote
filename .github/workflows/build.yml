@@ -18,6 +18,8 @@ jobs:
         with:
           flutter-version: '3.24.0'
           channel: 'stable'
+      - name: Lengkapi file project Flutter
+        run: flutter create --org com.jack --project-name jack_note .
       - run: flutter pub get
       - run: flutter build apk --release
       - name: Upload APK
